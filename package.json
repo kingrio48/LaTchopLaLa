@@ -1,0 +1,12 @@
+{
+  "name": "latchoplala",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["backend", "frontend", "shared"],
+  "scripts": {
+    "build": "npm run build --workspace=@latshop/shared && npm run build --workspace=backend && npm run build --workspace=frontend",
+    "test": "npm run test --workspace=backend",
+    "dev:api": "npm run dev --workspace=backend",
+    "dev:web": "npm run dev --workspace=frontend"
+  }
+}

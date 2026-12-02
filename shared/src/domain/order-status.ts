@@ -1,0 +1,13 @@
+export const ORDER_STATUSES = [
+  'EN_ATTENTE_PAIEMENT',
+  'PAYEE_EN_ATTENTE_ACCEPTATION',
+  'ACCEPTEE_EN_PREPARATION',
+  'PRETE',
+  'EN_COURS_DE_LIVRAISON',
+  'LIVREE',
+  'REFUSEE',
+  'ANNULEE',
+  'EN_LITIGE',
+] as const;
+
+export type OrderStatus = (typeof ORDER_STATUSES)[number];
